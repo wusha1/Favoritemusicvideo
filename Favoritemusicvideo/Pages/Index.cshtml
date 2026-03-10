@@ -1,0 +1,22 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Music Video";
+}
+
+<div class="text-center">
+    <h1 id="titleText" class="display-4 custom-title">My Favorite Song</h1>
+    <p class="intro-text">Here is one of my favorite songs with an embedded YouTube video.</p>
+
+    <div class="video-container">
+        <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/4fndeDfaWCg"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+        </iframe>
+    </div>
+
+    <button class="fun-button" onclick="animateTitle()">Click to Animate Title</button>
+</div>
